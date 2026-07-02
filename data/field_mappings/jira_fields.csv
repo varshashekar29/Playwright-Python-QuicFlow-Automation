@@ -1,0 +1,28 @@
+field_name,source_api_key,dest_api_key,field_type,create_value,update_value,dest_expected_create,dest_expected_update,can_delete,tier
+Summary,summary,summary,text,Original Summary,Updated Summary,Original Summary,Updated Summary,false,1
+Description,description,description,adf_text,Original description text,Updated description text,Original description text,Updated description text,true,1
+Short Text,customfield_10465,customfield_10632,text,Short original text,Short updated text,Short original text,Short updated text,true,1
+Paragraph,customfield_10518,customfield_10533,text,Paragraph original text,Paragraph updated text,Paragraph original text,Paragraph updated text,true,1
+Number,customfield_10454,customfield_10503,number,42,99,42,99,true,1
+URL,customfield_10464,customfield_10506,text,https://original.com,https://updated.com,https://original.com,https://updated.com,true,1
+Original Estimate,timeoriginalestimate,timeoriginalestimate,number,3600,7200,3600,7200,true,1
+Due Date,duedate,duedate,date,2026-06-10,2026-07-10,2026-06-10,2026-07-10,true,2
+Date Picker,customfield_10462,customfield_10500,date,2026-06-10,2026-07-10,2026-06-10,2026-07-10,true,2
+Date Time Picker,customfield_10463,customfield_10501,datetime,2026-06-10T10:00:00.000+0000,2026-07-10T10:00:00.000+0000,2026-06-10T10:00:00.000+0000,2026-07-10T10:00:00.000+0000,true,2
+Priority,priority,priority,option_single,High,Medium,High,Medium,true,3
+Select List Single,customfield_10458,customfield_10598,option_single,1,2,1,2,true,3
+Radio Button,customfield_10461,customfield_10505,option_single,Preeti 1,Preeti 2,Preeti 1,Preeti 2,true,3
+Resolution,resolution,resolution,option_single,Duplicate,Done,Won't Do,Done,true,3
+Select List Multiple,customfield_10459,customfield_10631,option_multi,1,1|2,1,1|2,true,3
+Checkbox,customfield_10460,customfield_10499,option_multi,1,1|2,1,1|2,true,3
+Labels System,labels,labels,label,TestLabel1,TestLabel2,TestLabel1,TestLabel2,true,3
+Label Custom,customfield_10455,customfield_10502,label,TestLabel1,TestLabel2,TestLabel1,TestLabel2,true,3
+Assignee,assignee,assignee,user_single,712020:ff998727-68ed-4ff1-890d-7ca6ce643ab3,60d99b07a3de4a006b64cc1f,62b54c5e9abb660ab14c78e3,712020:bcfdf6a9-8d1e-4bb5-960e-aa3a78970152,true,4
+Reporter,reporter,reporter,user_single,712020:ff998727-68ed-4ff1-890d-7ca6ce643ab3,60d99b07a3de4a006b64cc1f,62b54c5e9abb660ab14c78e3,712020:bcfdf6a9-8d1e-4bb5-960e-aa3a78970152,false,4
+User Picker Single,customfield_10456,customfield_10697,user_single,712020:ff998727-68ed-4ff1-890d-7ca6ce643ab3,60d99b07a3de4a006b64cc1f,62b54c5e9abb660ab14c78e3,712020:bcfdf6a9-8d1e-4bb5-960e-aa3a78970152,true,4
+User Picker Multi,customfield_10519,customfield_10698,user_multi,712020:ff998727-68ed-4ff1-890d-7ca6ce643ab3,712020:ff998727-68ed-4ff1-890d-7ca6ce643ab3|60d99b07a3de4a006b64cc1f,62b54c5e9abb660ab14c78e3,62b54c5e9abb660ab14c78e3|712020:bcfdf6a9-8d1e-4bb5-960e-aa3a78970152,true,4
+Group Picker,customfield_10457,customfield_10507,group,atlassian-addons-admin,Customers,atlassian-addons-admin,Customers,true,4
+Fix Versions,fixVersions,fixVersions,version,v1,v2,v1,v2,true,5
+Affects Versions,versions,versions,version,v1,v2,v1,v2,true,5
+Multi Version Picker,customfield_10486,customfield_10599,version,v1,v1|v2,v1,v1|v2,true,5
+Project Picker,customfield_10551,customfield_10508,project,CFMS,CFMS,CFMS,CFMS,false,5

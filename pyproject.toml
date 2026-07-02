@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"          # ← fixed (was "setuptools.backends.legacy:build")
+
+[project]
+name = "quicflow-tests"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.44.0",     # Browser automation
+    "pytest>=8.2.0",          # Test framework
+    "pytest-html>=4.1.1",     # HTML test reports
+    "requests>=2.32.0",       # HTTP calls to Jira API
+    "python-dotenv>=1.0.1",   # Read .env files
+    "tenacity>=8.3.0",        # Smart retry/polling (replaces time.sleep)
+]
+
+# Tell setuptools exactly which folders are packages.
+# Without this, it sees api_clients/ AND helpers/ and gets confused.
+[tool.setuptools.packages.find]
+include = ["api_clients*", "helpers*"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+strict = true
+python_version = "3.11"

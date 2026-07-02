@@ -1,0 +1,35 @@
+# ============================================================
+# NEVER commit these — they contain real credentials/secrets
+# ============================================================
+.env
+
+# Virtual environment — never commit this folder
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Test reports
+reports/
+*.html
+allure-results/
+allure-report/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
